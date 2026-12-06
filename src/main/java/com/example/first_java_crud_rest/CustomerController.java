@@ -1,5 +1,7 @@
 package com.example.first_java_crud_rest;
 
+import java.util.LinkedHashMap;
+import java.util.Map;
 import jakarta.validation.Valid;
 import java.net.URI;
 import java.util.List;
@@ -31,7 +33,15 @@ public class CustomerController {
         }
         return service.findAll();
     }
-
+    
+    @GetMapping("/statistics")
+    public Map<String, Object> statistics() {
+        Map<String, Object> result = new LinkedHashMap<>();
+        result.put("totalCustomers", service.count());
+        result.put("contributorStudentId", "73405");
+        return result;
+    }
+    
     @GetMapping("/{id}")
     public Customer getById(@PathVariable Long id) {
         return service.findById(id);
