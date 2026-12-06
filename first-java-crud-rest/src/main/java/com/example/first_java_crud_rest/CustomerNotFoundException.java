@@ -1,4 +1,4 @@
-package com.example.firstjavacrudrest;
+package com.example.first_java_crud_rest;
 
 public class CustomerNotFoundException extends RuntimeException {
 

@@ -1,4 +1,4 @@
-package com.example.firstjavacrudrest;
+package com.example.first_java_crud_rest;
 
 import java.util.List;
 import org.springframework.data.jpa.repository.JpaRepository;
